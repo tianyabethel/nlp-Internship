@@ -1,0 +1,211 @@
+query,intent
+show me homes in Irvine,browsing
+find houses in Anaheim,browsing
+browse condos in Tustin,browsing
+show available homes in Orange,browsing
+homes with pools in Irvine,browsing
+luxury homes in Newport Beach,browsing
+show me apartments in Santa Ana,browsing
+houses with gardens in Fullerton,browsing
+explore properties in Costa Mesa,browsing
+show homes near the beach,browsing
+find townhouses in Huntington Beach,browsing
+browse homes with fireplaces,browsing
+show properties with garages,browsing
+homes with balconies in Tustin,browsing
+find houses with patios,browsing
+show me modern homes,browsing
+browse single family homes,browsing
+show condos in Mission Viejo,browsing
+find homes in Brea,browsing
+show properties in Yorba Linda,browsing
+homes near parks in Irvine,browsing
+show houses with hardwood floors,browsing
+browse luxury properties,browsing
+find homes with mountain views,browsing
+show homes with large yards,browsing
+explore houses in Laguna Niguel,browsing
+show me properties in Westminster,browsing
+browse homes in Buena Park,browsing
+find houses in Garden Grove,browsing
+show condos with pools,browsing
+show homes with hot tubs,browsing
+browse properties with decks,browsing
+find homes with vaulted ceilings,browsing
+show houses with central air,browsing
+explore homes with walk-in closets,browsing
+show me three bedroom homes,browsing
+browse two bedroom condos,browsing
+find houses with four bedrooms,browsing
+show homes with two bathrooms,browsing
+browse properties near shopping,browsing
+show homes near schools,browsing
+find houses near restaurants,browsing
+explore neighborhoods in Irvine,browsing
+show properties near downtown,browsing
+browse homes in Santa Ana,browsing
+find condos in Anaheim,browsing
+show me homes in Fullerton,browsing
+browse properties in Orange,browsing
+show houses in Costa Mesa,browsing
+find homes in Newport Beach,browsing
+show homes with open floor plans,browsing
+browse properties with updated kitchens,browsing
+find homes with swimming pools,browsing
+show houses with outdoor space,browsing
+explore properties with scenic views,browsing
+show homes with spacious living rooms,browsing
+browse homes with modern designs,browsing
+find properties with gardens,browsing
+show houses with fireplaces,browsing
+browse homes near the coast,browsing
+show me residential properties,browsing
+find homes in Tustin,browsing
+explore houses in Brea,browsing
+show condos in Westminster,browsing
+browse homes in Yorba Linda,browsing
+find properties in Fountain Valley,browsing
+show houses in Laguna Niguel,browsing
+explore homes in Garden Grove,browsing
+browse properties in Mission Viejo,browsing
+show homes in Buena Park,browsing
+which Irvine neighborhoods have the lowest property taxes,researching
+compare housing prices in Irvine and Tustin,researching
+what are the benefits of living in Newport Beach,researching
+which areas in Anaheim have good schools,researching
+research average condo prices in Santa Ana,researching
+what should I know about HOA fees,researching
+compare condos and townhouses in Irvine,researching
+which neighborhoods have the best walkability,researching
+are property taxes higher in Newport Beach,researching
+what is the average cost per square foot in Orange,researching
+research the Irvine real estate market,researching
+which areas have the lowest HOA fees,researching
+compare living in Tustin and Fullerton,researching
+what affects home resale value,researching
+which neighborhoods are close to public transportation,researching
+explain the home buying process,researching
+what should buyers know about closing costs,researching
+research mortgage options for first time buyers,researching
+how do fixed rate mortgages work,researching
+what are the advantages of a condo,researching
+compare property values across Orange County,researching
+which areas have experienced the most appreciation,researching
+what is the difference between assessed and market value,researching
+research flood risks near coastal properties,researching
+which neighborhoods have access to hiking trails,researching
+compare school districts in Irvine and Tustin,researching
+what are typical maintenance costs for a house,researching
+how do HOA restrictions affect property ownership,researching
+research the rental market in Anaheim,researching
+what makes a neighborhood desirable,researching
+which areas have lower insurance costs,researching
+compare new construction and older homes,researching
+what should I inspect before buying a house,researching
+research zoning rules in Costa Mesa,researching
+how does location affect property value,researching
+what are the pros and cons of living near the coast,researching
+compare property taxes in Orange and Fullerton,researching
+which neighborhoods have more parks,researching
+what does seller financing mean,researching
+explain contingencies in a purchase agreement,researching
+how are mortgage interest rates determined,researching
+research the housing market in Newport Beach,researching
+what is a reasonable HOA fee for a condo,researching
+compare walkability in different Irvine neighborhoods,researching
+what are common home inspection problems,researching
+which areas have the best access to shopping,researching
+research the cost of living in Mission Viejo,researching
+how does square footage affect home value,researching
+what are the benefits of a gated community,researching
+compare single family homes and townhouses,researching
+what should I know about property disclosures,researching
+research local real estate trends in Tustin,researching
+how do property tax assessments work,researching
+which neighborhoods are near major employers,researching
+compare commute times from Irvine neighborhoods,researching
+what are the risks of buying an older home,researching
+research the demand for condos in Anaheim,researching
+what is included in closing costs,researching
+how do interest rates affect affordability,researching
+compare housing affordability in Orange County,researching
+which areas have lower crime rates,researching
+what are the advantages of new construction,researching
+research the long term value of coastal homes,researching
+how does an HOA reserve fund work,researching
+what is the difference between prequalified and preapproved,researching
+compare home prices in Fullerton and Brea,researching
+what factors influence neighborhood appreciation,researching
+research local school options near Irvine homes,researching
+what should I consider before choosing a neighborhood,researching
+find move-in ready homes in Irvine under 900k,high_intent_inquiry
+show houses in Anaheim under 750000,high_intent_inquiry
+I need a three bedroom home in Tustin below 850k,high_intent_inquiry
+find homes available for closing next month,high_intent_inquiry
+show properties with open houses this weekend,high_intent_inquiry
+find a four bedroom house in Irvine under 1.2 million,high_intent_inquiry
+looking to buy a condo in Santa Ana under 500k,high_intent_inquiry
+show new listings in Irvine under 900k,high_intent_inquiry
+find homes with seller financing in Anaheim,high_intent_inquiry
+I want a house with a pool in Orange under 1 million,high_intent_inquiry
+show move-in ready condos in Irvine,high_intent_inquiry
+find homes available for immediate occupancy,high_intent_inquiry
+looking for a two bathroom home in Tustin under 700k,high_intent_inquiry
+show houses with garages in Fullerton under 800k,high_intent_inquiry
+find a property I can tour this weekend,high_intent_inquiry
+I am ready to purchase a home in Irvine,high_intent_inquiry
+show homes under 950k with at least three bedrooms,high_intent_inquiry
+find available homes in Newport Beach under 1.5 million,high_intent_inquiry
+looking to make an offer on a house in Anaheim,high_intent_inquiry
+show properties with flexible closing dates,high_intent_inquiry
+find a home in Costa Mesa under 1 million,high_intent_inquiry
+I need a condo in Irvine with low HOA fees under 600k,high_intent_inquiry
+show listings with open house appointments tomorrow,high_intent_inquiry
+find newly listed homes in Tustin under 850k,high_intent_inquiry
+looking for a house with a pool that is ready to move into,high_intent_inquiry
+show four bedroom homes in Orange under 950k,high_intent_inquiry
+find a townhouse in Mission Viejo under 700k,high_intent_inquiry
+I want to schedule a viewing for a home in Irvine,high_intent_inquiry
+show properties available for purchase immediately,high_intent_inquiry
+find a home in Fullerton with seller financing,high_intent_inquiry
+looking to buy a house before the end of the year,high_intent_inquiry
+show homes in Brea under 800k with a garage,high_intent_inquiry
+find move-in ready houses in Yorba Linda,high_intent_inquiry
+I need a home in Laguna Niguel under 1.1 million,high_intent_inquiry
+show listings with confirmed open houses this Sunday,high_intent_inquiry
+find properties in Garden Grove under 750k,high_intent_inquiry
+I am interested in purchasing a three bedroom condo,high_intent_inquiry
+show homes in Westminster under 650k,high_intent_inquiry
+find a property with a flexible closing timeline,high_intent_inquiry
+looking to purchase a home in Newport Beach this month,high_intent_inquiry
+show new listings under 900k in Irvine with a pool,high_intent_inquiry
+find homes available for viewing immediately,high_intent_inquiry
+I want to schedule a showing for a house in Tustin,high_intent_inquiry
+show houses with four bedrooms under 1 million,high_intent_inquiry
+find a move-in ready home near Irvine under 850k,high_intent_inquiry
+looking to buy a house with at least two bathrooms,high_intent_inquiry
+show properties with seller financing under 800k,high_intent_inquiry
+find a home in Anaheim that I can tour tomorrow,high_intent_inquiry
+I need a condo in Costa Mesa under 600k,high_intent_inquiry
+show homes listed this week in Orange under 900k,high_intent_inquiry
+find a house with a garage and pool under 950k,high_intent_inquiry
+I am ready to schedule a property tour,high_intent_inquiry
+show homes with immediate availability in Fullerton,high_intent_inquiry
+find a three bedroom house in Brea under 850k,high_intent_inquiry
+looking to purchase a home with a large yard,high_intent_inquiry
+show listings with open houses this Saturday in Irvine,high_intent_inquiry
+find a property under 1.2 million in Newport Beach,high_intent_inquiry
+I want to make an offer on a move-in ready home,high_intent_inquiry
+show homes in Tustin under 900k available now,high_intent_inquiry
+find a two bedroom condo in Irvine under 550k,high_intent_inquiry
+looking for a property to close within 30 days,high_intent_inquiry
+show houses in Mission Viejo under 850k with a pool,high_intent_inquiry
+find newly listed properties in Anaheim under 800k,high_intent_inquiry
+I need a move-in ready townhouse in Orange under 700k,high_intent_inquiry
+show available homes in Costa Mesa with open houses,high_intent_inquiry
+find a house in Fullerton under 900k that is ready now,high_intent_inquiry
+I want to arrange a viewing this weekend,high_intent_inquiry
+show properties in Irvine with seller financing under 1 million,high_intent_inquiry
+find a home in Santa Ana under 650k for immediate purchase,high_intent_inquiry
+looking to buy a three bedroom house in Yorba Linda,high_intent_inquiry
+show homes available for closing within 45 days,high_intent_inquiry
