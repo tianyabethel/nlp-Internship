@@ -217,3 +217,16 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 node_modules/
+
+# Local datasets and generated model artifacts
+data/
+Week-5/artifacts/
+anaconda_projects/
+
+# Local environment and secrets
+backend/.env
+
+# Python and coverage output
+__pycache__/
+.pytest_cache/
+.coverage

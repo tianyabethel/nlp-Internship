@@ -8,13 +8,11 @@ class EntityExtractor:
             return None
 
         patterns = [
-            r"(\d+)\s*(?:bed|br|bedroom)s?\b",
-            r"(\d+)\s*bd\b"
+            r"\b(\d+)\s*(?:[A-Za-z-]+\s+){0,2}(?:bedrooms?|beds?|br|bd)\b"
         ]
 
         for pattern in patterns:
             match = re.search(pattern, text, re.I)
-
             if match:
                 return int(match.group(1))
 
@@ -24,15 +22,11 @@ class EntityExtractor:
         if not text:
             return None
 
-        patterns = [
-            r"(\d+(?:\.\d+)?)\s*(?:bath|ba|bathroom)s?\b"
-        ]
+        pattern = r"\b(\d+(?:\.\d+)?)\s*(?:bathrooms?|baths?|ba)\b"
+        match = re.search(pattern, text, re.I)
 
-        for pattern in patterns:
-            match = re.search(pattern, text, re.I)
-
-            if match:
-                return float(match.group(1))
+        if match:
+            return float(match.group(1))
 
         return None
 
@@ -40,11 +34,26 @@ class EntityExtractor:
         if not text:
             return None
 
-        match = re.search(r"\$?(\d{1,3}(?:,\d{3})+|\d{5,})", text)
+        # Require a dollar sign so square footage and bedroom counts
+        # are not mistaken for prices.
+        pattern = r"\$\s*(\d+(?:,\d{3})*(?:\.\d+)?)\s*([km]?)\b"
 
-        if match:
-           return int(match.group(1).replace(",", ""))
+        for match in re.finditer(pattern, text, re.I):
+            following_text = text[match.end():match.end() + 25].lower()
 
+            # Do not mistake a stated price reduction for the asking price.
+            if re.match(r"\s*(?:reduction|reduced|off)", following_text):
+                continue
+
+            value = float(match.group(1).replace(",", ""))
+            suffix = match.group(2).lower()
+
+            if suffix == "k":
+                value *= 1000
+            elif suffix == "m":
+                value *= 1000000
+
+            return int(value)
 
         return None
 
@@ -53,15 +62,11 @@ class EntityExtractor:
             return None
 
         patterns = [
-            r"(\d[\d,]*)\s*square feet",
-            r"(\d[\d,]*)\s*sqft",
-            r"(\d[\d,]*)\s*sq\.?\s*ft\.?",
-            r"(\d[\d,]*)\s*sf"
+            r"\b([\d,]+)\s*(?:square feet|sq\.?\s*ft\.?|sqft|sf)\b"
         ]
 
         for pattern in patterns:
             match = re.search(pattern, text, re.I)
-
             if match:
                 return int(match.group(1).replace(",", ""))
 
@@ -84,7 +89,9 @@ class EntityExtractor:
             "patio",
             "deck",
             "vaulted ceilings",
-            "mountain views"
+            "mountain views",
+            "garden",
+            "spa"
         ]
 
         found = []

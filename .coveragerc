@@ -1,0 +1,14 @@
+[run]
+source =
+    Week-3
+    Week-4
+    Week-8
+    Week-9
+omit =
+    */test_*.py
+    */tests/*
+    */evaluate_summaries.py
+    */listing_workflow.py
+
+[report]
+show_missing = True
